@@ -1,0 +1,14 @@
+{"Time":"2026-12-25T20:35:09.70237688-05:00","Action":"start","Package":"github.com/Trenyx/flakeodds/testdata/order"}
+{"Time":"2026-12-25T20:35:09.711832615-05:00","Action":"output","Package":"github.com/Trenyx/flakeodds/testdata/order","Output":"-test.shuffle 1\n"}
+{"Time":"2026-12-25T20:35:09.712781121-05:00","Action":"run","Package":"github.com/Trenyx/flakeodds/testdata/order","Test":"TestWrite"}
+{"Time":"2026-12-25T20:35:09.71279443-05:00","Action":"output","Package":"github.com/Trenyx/flakeodds/testdata/order","Test":"TestWrite","Output":"=== RUN   TestWrite\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:09.712811043-05:00","Action":"output","Package":"github.com/Trenyx/flakeodds/testdata/order","Test":"TestWrite","Output":"--- PASS: TestWrite (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:09.712817898-05:00","Action":"pass","Package":"github.com/Trenyx/flakeodds/testdata/order","Test":"TestWrite","Elapsed":0}
+{"Time":"2026-12-25T20:35:09.712832333-05:00","Action":"run","Package":"github.com/Trenyx/flakeodds/testdata/order","Test":"TestRead"}
+{"Time":"2026-12-25T20:35:09.712836581-05:00","Action":"output","Package":"github.com/Trenyx/flakeodds/testdata/order","Test":"TestRead","Output":"=== RUN   TestRead\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:09.712841867-05:00","Action":"output","Package":"github.com/Trenyx/flakeodds/testdata/order","Test":"TestRead","Output":"    order_test.go:10: unexpected write\n","OutputType":"error"}
+{"Time":"2026-12-25T20:35:09.712850073-05:00","Action":"output","Package":"github.com/Trenyx/flakeodds/testdata/order","Test":"TestRead","Output":"--- FAIL: TestRead (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:09.712855114-05:00","Action":"fail","Package":"github.com/Trenyx/flakeodds/testdata/order","Test":"TestRead","Elapsed":0}
+{"Time":"2026-12-25T20:35:09.712861445-05:00","Action":"output","Package":"github.com/Trenyx/flakeodds/testdata/order","Output":"FAIL\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:09.713858581-05:00","Action":"output","Package":"github.com/Trenyx/flakeodds/testdata/order","Output":"FAIL\tgithub.com/Trenyx/flakeodds/testdata/order\t0.009s\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:09.713894627-05:00","Action":"fail","Package":"github.com/Trenyx/flakeodds/testdata/order","Elapsed":0.012}

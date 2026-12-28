@@ -1,0 +1,8 @@
+{"Time":"2026-12-25T20:35:23.667032604-05:00","Action":"start","Package":"demo/exit"}
+{"Time":"2026-12-25T20:35:23.672498116-05:00","Action":"run","Package":"demo/exit","Test":"TestExit"}
+{"Time":"2026-12-25T20:35:23.672610097-05:00","Action":"output","Package":"demo/exit","Test":"TestExit","Output":"=== RUN   TestExit\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:23.67268035-05:00","Action":"output","Package":"demo/exit","Test":"TestExit","Output":"--- PASS: TestExit (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:23.672693439-05:00","Action":"pass","Package":"demo/exit","Test":"TestExit","Elapsed":0}
+{"Time":"2026-12-25T20:35:23.672703651-05:00","Action":"output","Package":"demo/exit","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:23.673090655-05:00","Action":"output","Package":"demo/exit","Output":"FAIL\tdemo/exit\t0.004s\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:23.673149488-05:00","Action":"fail","Package":"demo/exit","Elapsed":0.006}

@@ -1,0 +1,13 @@
+{"Time":"2026-12-25T20:35:29.086838191-05:00","Action":"start","Package":"demo/cpu"}
+{"Time":"2026-12-25T20:35:29.09413356-05:00","Action":"run","Package":"demo/cpu","Test":"TestC"}
+{"Time":"2026-12-25T20:35:29.094315718-05:00","Action":"output","Package":"demo/cpu","Test":"TestC","Output":"=== RUN   TestC\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:29.09437434-05:00","Action":"output","Package":"demo/cpu","Test":"TestC","Output":"--- PASS: TestC (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:29.094384435-05:00","Action":"pass","Package":"demo/cpu","Test":"TestC","Elapsed":0}
+{"Time":"2026-12-25T20:35:29.094398305-05:00","Action":"run","Package":"demo/cpu","Test":"TestC"}
+{"Time":"2026-12-25T20:35:29.094402747-05:00","Action":"output","Package":"demo/cpu","Test":"TestC","Output":"=== RUN   TestC\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:29.094408269-05:00","Action":"output","Package":"demo/cpu","Test":"TestC","Output":"    c_test.go:10: four\n","OutputType":"error"}
+{"Time":"2026-12-25T20:35:29.094415012-05:00","Action":"output","Package":"demo/cpu","Test":"TestC","Output":"--- FAIL: TestC (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:29.094421928-05:00","Action":"fail","Package":"demo/cpu","Test":"TestC","Elapsed":0}
+{"Time":"2026-12-25T20:35:29.094427543-05:00","Action":"output","Package":"demo/cpu","Output":"FAIL\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:29.097839228-05:00","Action":"output","Package":"demo/cpu","Output":"FAIL\tdemo/cpu\t0.010s\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:29.097915907-05:00","Action":"fail","Package":"demo/cpu","Elapsed":0.011}

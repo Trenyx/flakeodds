@@ -1,0 +1,6 @@
+{"ImportPath":"demo/dep","Action":"build-output","Output":"# demo/dep\n"}
+{"ImportPath":"demo/dep","Action":"build-output","Output":"dep/dep.go:3:13: undefined: unknown\n"}
+{"ImportPath":"demo/dep","Action":"build-fail"}
+{"Time":"2026-12-25T20:35:24.885213343-05:00","Action":"start","Package":"demo/consumer"}
+{"Time":"2026-12-25T20:35:24.885593156-05:00","Action":"output","Package":"demo/consumer","Output":"FAIL\tdemo/consumer [build failed]\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:24.885634471-05:00","Action":"fail","Package":"demo/consumer","Elapsed":0,"FailedBuild":"demo/dep"}

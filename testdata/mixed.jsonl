@@ -1,0 +1,46 @@
+{"Time":"2026-12-25T20:35:26.74086136-05:00","Action":"start","Package":"demo/mixed"}
+{"Time":"2026-12-25T20:35:26.746551653-05:00","Action":"run","Package":"demo/mixed","Test":"TestParallel"}
+{"Time":"2026-12-25T20:35:26.746685523-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel","Output":"=== RUN   TestParallel\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.746718523-05:00","Action":"run","Package":"demo/mixed","Test":"TestParallel/left"}
+{"Time":"2026-12-25T20:35:26.746726032-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/left","Output":"=== RUN   TestParallel/left\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.746740881-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/left","Output":"=== PAUSE TestParallel/left\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.746754618-05:00","Action":"pause","Package":"demo/mixed","Test":"TestParallel/left"}
+{"Time":"2026-12-25T20:35:26.74676314-05:00","Action":"run","Package":"demo/mixed","Test":"TestParallel/right"}
+{"Time":"2026-12-25T20:35:26.746767372-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/right","Output":"=== RUN   TestParallel/right\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.74677552-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/right","Output":"=== PAUSE TestParallel/right\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.746781143-05:00","Action":"pause","Package":"demo/mixed","Test":"TestParallel/right"}
+{"Time":"2026-12-25T20:35:26.746785912-05:00","Action":"cont","Package":"demo/mixed","Test":"TestParallel/left"}
+{"Time":"2026-12-25T20:35:26.746796509-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/left","Output":"=== CONT  TestParallel/left\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.746802359-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/left","Output":"    mixed_test.go:19: preparing a long list of orders in the store\n"}
+{"Time":"2026-12-25T20:35:26.746809268-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/left","Output":"    mixed_test.go:19: preparing a long list of orders in the store\n"}
+{"Time":"2026-12-25T20:35:26.746814781-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/left","Output":"    mixed_test.go:19: preparing a long list of orders in the store\n"}
+{"Time":"2026-12-25T20:35:26.746820086-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/left","Output":"    mixed_test.go:19: preparing a long list of orders in the store\n"}
+{"Time":"2026-12-25T20:35:26.746826858-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/left","Output":"    mixed_test.go:19: preparing a long list of orders in the store\n"}
+{"Time":"2026-12-25T20:35:26.746833528-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/left","Output":"    mixed_test.go:19: preparing a long list of orders in the store\n"}
+{"Time":"2026-12-25T20:35:26.746838547-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/left","Output":"    mixed_test.go:19: preparing a long list of orders in the store\n"}
+{"Time":"2026-12-25T20:35:26.746844159-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/left","Output":"    mixed_test.go:19: preparing a long list of orders in the store\n"}
+{"Time":"2026-12-25T20:35:26.746849238-05:00","Action":"cont","Package":"demo/mixed","Test":"TestParallel/right"}
+{"Time":"2026-12-25T20:35:26.74685308-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/right","Output":"=== CONT  TestParallel/right\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.746861565-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/right","Output":"    mixed_test.go:25: other store\n"}
+{"Time":"2026-12-25T20:35:26.746869955-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/right","Output":"--- PASS: TestParallel/right (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.746875008-05:00","Action":"pass","Package":"demo/mixed","Test":"TestParallel/right","Elapsed":0}
+{"Time":"2026-12-25T20:35:26.746902313-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/left","Output":"    mixed_test.go:23: got 3 orders, want 4\n","OutputType":"error"}
+{"Time":"2026-12-25T20:35:26.74690871-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel/left","Output":"--- FAIL: TestParallel/left (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.746913869-05:00","Action":"fail","Package":"demo/mixed","Test":"TestParallel/left","Elapsed":0}
+{"Time":"2026-12-25T20:35:26.746918428-05:00","Action":"output","Package":"demo/mixed","Test":"TestParallel","Output":"--- FAIL: TestParallel (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.746924082-05:00","Action":"fail","Package":"demo/mixed","Test":"TestParallel","Elapsed":0}
+{"Time":"2026-12-25T20:35:26.746932691-05:00","Action":"run","Package":"demo/mixed","Test":"FuzzEcho"}
+{"Time":"2026-12-25T20:35:26.746936711-05:00","Action":"output","Package":"demo/mixed","Test":"FuzzEcho","Output":"=== RUN   FuzzEcho\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.74702384-05:00","Action":"run","Package":"demo/mixed","Test":"FuzzEcho/seed#0"}
+{"Time":"2026-12-25T20:35:26.747031271-05:00","Action":"output","Package":"demo/mixed","Test":"FuzzEcho/seed#0","Output":"=== RUN   FuzzEcho/seed#0\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.747141512-05:00","Action":"output","Package":"demo/mixed","Test":"FuzzEcho/seed#0","Output":"--- PASS: FuzzEcho/seed#0 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.747151915-05:00","Action":"pass","Package":"demo/mixed","Test":"FuzzEcho/seed#0","Elapsed":0}
+{"Time":"2026-12-25T20:35:26.747160481-05:00","Action":"output","Package":"demo/mixed","Test":"FuzzEcho","Output":"--- PASS: FuzzEcho (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.747165561-05:00","Action":"pass","Package":"demo/mixed","Test":"FuzzEcho","Elapsed":0}
+{"Time":"2026-12-25T20:35:26.74716983-05:00","Action":"run","Package":"demo/mixed","Test":"Example"}
+{"Time":"2026-12-25T20:35:26.747173564-05:00","Action":"output","Package":"demo/mixed","Test":"Example","Output":"=== RUN   Example\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.747295739-05:00","Action":"output","Package":"demo/mixed","Test":"Example","Output":"--- PASS: Example (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.74730477-05:00","Action":"pass","Package":"demo/mixed","Test":"Example","Elapsed":0}
+{"Time":"2026-12-25T20:35:26.747317201-05:00","Action":"output","Package":"demo/mixed","Output":"FAIL\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.75095138-05:00","Action":"output","Package":"demo/mixed","Output":"FAIL\tdemo/mixed\t0.010s\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:26.751006277-05:00","Action":"fail","Package":"demo/mixed","Elapsed":0.01}

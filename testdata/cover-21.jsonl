@@ -1,0 +1,22 @@
+{"Time":"2026-12-25T22:49:49.985895346-05:00","Action":"start","Package":"ex.com/demo/cov"}
+{"Time":"2026-12-25T22:49:49.986014024-05:00","Action":"run","Package":"ex.com/demo/cov","Test":"TestAdd"}
+{"Time":"2026-12-25T22:49:49.986020226-05:00","Action":"output","Package":"ex.com/demo/cov","Test":"TestAdd","Output":"=== RUN   TestAdd\n"}
+{"Time":"2026-12-25T22:49:49.986030205-05:00","Action":"output","Package":"ex.com/demo/cov","Test":"TestAdd","Output":"--- PASS: TestAdd (0.00s)\n"}
+{"Time":"2026-12-25T22:49:49.986037336-05:00","Action":"pass","Package":"ex.com/demo/cov","Test":"TestAdd","Elapsed":0}
+{"Time":"2026-12-25T22:49:49.98604453-05:00","Action":"output","Package":"ex.com/demo/cov","Output":"PASS\n"}
+{"Time":"2026-12-25T22:49:49.986049168-05:00","Action":"output","Package":"ex.com/demo/cov","Output":"coverage: 100.0% of statements\n"}
+{"Time":"2026-12-25T22:49:49.98605372-05:00","Action":"output","Package":"ex.com/demo/cov","Output":"ok  \tex.com/demo/cov\t(cached)\tcoverage: 100.0% of statements\n"}
+{"Time":"2026-12-25T22:49:49.986059663-05:00","Action":"pass","Package":"ex.com/demo/cov","Elapsed":0}
+{"Time":"2026-12-25T22:49:49.986121158-05:00","Action":"start","Package":"ex.com/demo/cpu"}
+{"Time":"2026-12-25T22:49:49.986148498-05:00","Action":"run","Package":"ex.com/demo/cpu","Test":"TestC"}
+{"Time":"2026-12-25T22:49:49.986153384-05:00","Action":"output","Package":"ex.com/demo/cpu","Test":"TestC","Output":"=== RUN   TestC\n"}
+{"Time":"2026-12-25T22:49:49.986160262-05:00","Action":"output","Package":"ex.com/demo/cpu","Test":"TestC","Output":"--- PASS: TestC (0.00s)\n"}
+{"Time":"2026-12-25T22:49:49.986166646-05:00","Action":"pass","Package":"ex.com/demo/cpu","Test":"TestC","Elapsed":0}
+{"Time":"2026-12-25T22:49:49.986171937-05:00","Action":"run","Package":"ex.com/demo/cpu","Test":"TestD"}
+{"Time":"2026-12-25T22:49:49.98617494-05:00","Action":"output","Package":"ex.com/demo/cpu","Test":"TestD","Output":"=== RUN   TestD\n"}
+{"Time":"2026-12-25T22:49:49.986178824-05:00","Action":"output","Package":"ex.com/demo/cpu","Test":"TestD","Output":"--- PASS: TestD (0.00s)\n"}
+{"Time":"2026-12-25T22:49:49.986182016-05:00","Action":"pass","Package":"ex.com/demo/cpu","Test":"TestD","Elapsed":0}
+{"Time":"2026-12-25T22:49:49.986187898-05:00","Action":"output","Package":"ex.com/demo/cpu","Output":"PASS\n"}
+{"Time":"2026-12-25T22:49:49.986190852-05:00","Action":"output","Package":"ex.com/demo/cpu","Output":"coverage: [no statements]\n"}
+{"Time":"2026-12-25T22:49:49.986193826-05:00","Action":"output","Package":"ex.com/demo/cpu","Output":"ok  \tex.com/demo/cpu\t(cached)\tcoverage: [no statements]\n"}
+{"Time":"2026-12-25T22:49:49.986199238-05:00","Action":"pass","Package":"ex.com/demo/cpu","Elapsed":0}

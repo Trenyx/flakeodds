@@ -1,0 +1,16 @@
+{"Time":"2026-12-25T22:49:31.619389192-05:00","Action":"run","Package":"ex.com/demo/leaky","Test":"TestLeaky"}
+{"Time":"2026-12-25T22:49:31.619715944-05:00","Action":"output","Package":"ex.com/demo/leaky","Test":"TestLeaky","Output":"=== RUN   TestLeaky\n"}
+{"Time":"2026-12-25T22:49:31.619745265-05:00","Action":"output","Package":"ex.com/demo/leaky","Test":"TestLeaky","Output":"--- PASS: TestLeaky (0.00s)\n"}
+{"Time":"2026-12-25T22:49:31.619751625-05:00","Action":"pass","Package":"ex.com/demo/leaky","Test":"TestLeaky","Elapsed":0}
+{"Time":"2026-12-25T22:49:31.619760155-05:00","Action":"run","Package":"ex.com/demo/leaky","Test":"TestBystander"}
+{"Time":"2026-12-25T22:49:31.619765425-05:00","Action":"output","Package":"ex.com/demo/leaky","Test":"TestBystander","Output":"=== RUN   TestBystander\n"}
+{"Time":"2026-12-25T22:49:31.619770371-05:00","Action":"output","Package":"ex.com/demo/leaky","Test":"TestBystander","Output":"    l_test.go:9: busy\n"}
+{"Time":"2026-12-25T22:49:31.642482441-05:00","Action":"output","Package":"ex.com/demo/leaky","Test":"TestBystander","Output":"panic: leaked\n"}
+{"Time":"2026-12-25T22:49:31.642561379-05:00","Action":"output","Package":"ex.com/demo/leaky","Test":"TestBystander","Output":"\n"}
+{"Time":"2026-12-25T22:49:31.642568547-05:00","Action":"output","Package":"ex.com/demo/leaky","Test":"TestBystander","Output":"goroutine 20 [running]:\n"}
+{"Time":"2026-12-25T22:49:31.642576482-05:00","Action":"output","Package":"ex.com/demo/leaky","Test":"TestBystander","Output":"ex.com/demo/leaky.TestLeaky.func1()\n"}
+{"Time":"2026-12-25T22:49:31.642582806-05:00","Action":"output","Package":"ex.com/demo/leaky","Test":"TestBystander","Output":"\tleaky/l_test.go:8 +0x31\n"}
+{"Time":"2026-12-25T22:49:31.642589659-05:00","Action":"output","Package":"ex.com/demo/leaky","Test":"TestBystander","Output":"created by ex.com/demo/leaky.TestLeaky\n"}
+{"Time":"2026-12-25T22:49:31.642594854-05:00","Action":"output","Package":"ex.com/demo/leaky","Test":"TestBystander","Output":"\tleaky/l_test.go:8 +0x25\n"}
+{"Time":"2026-12-25T22:49:31.642852838-05:00","Action":"output","Package":"ex.com/demo/leaky","Output":"FAIL\tex.com/demo/leaky\t0.026s\n"}
+{"Time":"2026-12-25T22:49:31.642890439-05:00","Action":"fail","Package":"ex.com/demo/leaky","Elapsed":0.026}

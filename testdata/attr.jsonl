@@ -1,0 +1,16 @@
+{"Time":"2026-12-25T20:35:27.915503764-05:00","Action":"start","Package":"demo/attr"}
+{"Time":"2026-12-25T20:35:27.920331125-05:00","Action":"run","Package":"demo/attr","Test":"TestAttr"}
+{"Time":"2026-12-25T20:35:27.920408358-05:00","Action":"output","Package":"demo/attr","Test":"TestAttr","Output":"=== RUN   TestAttr\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:27.920439688-05:00","Action":"attr","Package":"demo/attr","Test":"TestAttr","Key":"owner","Value":"me"}
+{"Time":"2026-12-25T20:35:27.920447144-05:00","Action":"output","Package":"demo/attr","Test":"TestAttr","Output":"=== ATTR  TestAttr owner me\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:27.92046424-05:00","Action":"output","Package":"demo/attr","Test":"TestAttr","Output":"--- PASS: TestAttr (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:27.920477108-05:00","Action":"pass","Package":"demo/attr","Test":"TestAttr","Elapsed":0}
+{"Time":"2026-12-25T20:35:27.920487519-05:00","Action":"run","Package":"demo/attr","Test":"TestArtifact"}
+{"Time":"2026-12-25T20:35:27.920492085-05:00","Action":"output","Package":"demo/attr","Test":"TestArtifact","Output":"=== RUN   TestArtifact\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:27.92050009-05:00","Action":"artifacts","Package":"demo/attr","Test":"TestArtifact","Path":"tmp/_artifacts/attr/TestArtifact/2066429135"}
+{"Time":"2026-12-25T20:35:27.920505118-05:00","Action":"output","Package":"demo/attr","Test":"TestArtifact","Output":"=== ARTIFACTS TestArtifact tmp/_artifacts/attr/TestArtifact/2066429135\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:27.920515235-05:00","Action":"output","Package":"demo/attr","Test":"TestArtifact","Output":"--- PASS: TestArtifact (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:27.920520215-05:00","Action":"pass","Package":"demo/attr","Test":"TestArtifact","Elapsed":0}
+{"Time":"2026-12-25T20:35:27.920525796-05:00","Action":"output","Package":"demo/attr","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:27.920612037-05:00","Action":"output","Package":"demo/attr","Output":"ok  \tdemo/attr\t0.005s\n"}
+{"Time":"2026-12-25T20:35:27.920626291-05:00","Action":"pass","Package":"demo/attr","Elapsed":0.005}

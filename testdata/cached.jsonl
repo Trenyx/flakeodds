@@ -1,0 +1,8 @@
+{"Time":"2026-12-25T20:35:31.869051361-05:00","Action":"start","Package":"demo/cpu"}
+{"Time":"2026-12-25T20:35:31.869327462-05:00","Action":"run","Package":"demo/cpu","Test":"TestC"}
+{"Time":"2026-12-25T20:35:31.86933653-05:00","Action":"output","Package":"demo/cpu","Test":"TestC","Output":"=== RUN   TestC\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:31.869373503-05:00","Action":"output","Package":"demo/cpu","Test":"TestC","Output":"--- PASS: TestC (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:31.869378806-05:00","Action":"pass","Package":"demo/cpu","Test":"TestC","Elapsed":0}
+{"Time":"2026-12-25T20:35:31.869385478-05:00","Action":"output","Package":"demo/cpu","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:31.869389303-05:00","Action":"output","Package":"demo/cpu","Output":"ok  \tdemo/cpu\t(cached)\n"}
+{"Time":"2026-12-25T20:35:31.869396338-05:00","Action":"pass","Package":"demo/cpu","Elapsed":0}

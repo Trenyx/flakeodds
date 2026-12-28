@@ -1,0 +1,71 @@
+{"Time":"2026-12-25T21:00:32.40261627-05:00","Action":"start","Package":"demo/parallel"}
+{"Time":"2026-12-25T21:00:32.411165603-05:00","Action":"run","Package":"demo/parallel","Test":"TestParallel"}
+{"Time":"2026-12-25T21:00:32.411307666-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel","Output":"=== RUN   TestParallel\n","OutputType":"frame"}
+{"Time":"2026-12-25T21:00:32.411345223-05:00","Action":"run","Package":"demo/parallel","Test":"TestParallel/A"}
+{"Time":"2026-12-25T21:00:32.411357948-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/A","Output":"=== RUN   TestParallel/A\n","OutputType":"frame"}
+{"Time":"2026-12-25T21:00:32.411369471-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/A","Output":"=== PAUSE TestParallel/A\n","OutputType":"frame"}
+{"Time":"2026-12-25T21:00:32.411374667-05:00","Action":"pause","Package":"demo/parallel","Test":"TestParallel/A"}
+{"Time":"2026-12-25T21:00:32.411380633-05:00","Action":"run","Package":"demo/parallel","Test":"TestParallel/B"}
+{"Time":"2026-12-25T21:00:32.411385032-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"=== RUN   TestParallel/B\n","OutputType":"frame"}
+{"Time":"2026-12-25T21:00:32.411390968-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"=== PAUSE TestParallel/B\n","OutputType":"frame"}
+{"Time":"2026-12-25T21:00:32.411395788-05:00","Action":"pause","Package":"demo/parallel","Test":"TestParallel/B"}
+{"Time":"2026-12-25T21:00:32.411401268-05:00","Action":"cont","Package":"demo/parallel","Test":"TestParallel/A"}
+{"Time":"2026-12-25T21:00:32.411412227-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/A","Output":"=== CONT  TestParallel/A\n","OutputType":"frame"}
+{"Time":"2026-12-25T21:00:32.411417841-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/A","Output":"panic: simulated by TestParallel/A\n"}
+{"Time":"2026-12-25T21:00:32.411423589-05:00","Action":"cont","Package":"demo/parallel","Test":"TestParallel/B"}
+{"Time":"2026-12-25T21:00:32.41142839-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"=== CONT  TestParallel/B\n","OutputType":"frame"}
+{"Time":"2026-12-25T21:00:32.411433678-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"panic: simulated by TestParallel/B\n"}
+{"Time":"2026-12-25T21:00:32.713723432-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"panic: test timed out after 300ms\n"}
+{"Time":"2026-12-25T21:00:32.713787849-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\trunning tests:\n"}
+{"Time":"2026-12-25T21:00:32.71379762-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\t\tTestParallel/A (0s)\n"}
+{"Time":"2026-12-25T21:00:32.71380497-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\t\tTestParallel/B (0s)\n"}
+{"Time":"2026-12-25T21:00:32.713809398-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\n"}
+{"Time":"2026-12-25T21:00:32.713819388-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"goroutine 20 [running]:\n"}
+{"Time":"2026-12-25T21:00:32.713823976-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"testing.(*M).startAlarm.func1()\n"}
+{"Time":"2026-12-25T21:00:32.713835332-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\ttesting/testing.go:2961 +0x34a\n"}
+{"Time":"2026-12-25T21:00:32.713841922-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"created by time.goFunc\n"}
+{"Time":"2026-12-25T21:00:32.713846533-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\ttime/sleep.go:182 +0x2d\n"}
+{"Time":"2026-12-25T21:00:32.713850876-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\n"}
+{"Time":"2026-12-25T21:00:32.713855657-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"goroutine 1 [chan receive]:\n"}
+{"Time":"2026-12-25T21:00:32.713879689-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"testing.(*T).Run(0x68c7ea26008, {0x556e0f?, 0x68c7e98eaa0?}, 0x6d44a0)\n"}
+{"Time":"2026-12-25T21:00:32.713886787-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\ttesting/testing.go:2268 +0x4f2\n"}
+{"Time":"2026-12-25T21:00:32.713891458-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"testing.runTests.func1(0x68c7ea26008)\n"}
+{"Time":"2026-12-25T21:00:32.713896029-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\ttesting/testing.go:2744 +0x37\n"}
+{"Time":"2026-12-25T21:00:32.713900631-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"testing.tRunner(0x68c7ea26008, 0x68c7e98ebc8)\n"}
+{"Time":"2026-12-25T21:00:32.713905025-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\ttesting/testing.go:2195 +0xea\n"}
+{"Time":"2026-12-25T21:00:32.713913418-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"testing.runTests({0x5551be, 0x4}, {0x5572b3, 0xd}, 0x68c7e91c360, {0x6ee8d8, 0x1, 0x1}, {0xc2c3e5d02a5eb446, 0x11e6bb9c, ...})\n"}
+{"Time":"2026-12-25T21:00:32.71391978-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\ttesting/testing.go:2742 +0x510\n"}
+{"Time":"2026-12-25T21:00:32.71392415-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"testing.(*M).Run(0x68c7e972960)\n"}
+{"Time":"2026-12-25T21:00:32.713928642-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\ttesting/testing.go:2602 +0x6af\n"}
+{"Time":"2026-12-25T21:00:32.713933151-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"main.main()\n"}
+{"Time":"2026-12-25T21:00:32.713937583-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\t_testmain.go:46 +0x9b\n"}
+{"Time":"2026-12-25T21:00:32.713941893-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\n"}
+{"Time":"2026-12-25T21:00:32.713946359-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"goroutine 3 [chan receive]:\n"}
+{"Time":"2026-12-25T21:00:32.713950931-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"testing.tRunner.func1()\n"}
+{"Time":"2026-12-25T21:00:32.713955288-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\ttesting/testing.go:2144 +0x425\n"}
+{"Time":"2026-12-25T21:00:32.713960004-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"testing.tRunner(0x68c7ea26248, 0x6d44a0)\n"}
+{"Time":"2026-12-25T21:00:32.713967014-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\ttesting/testing.go:2201 +0x123\n"}
+{"Time":"2026-12-25T21:00:32.713971927-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"created by testing.(*T).Run in goroutine 1\n"}
+{"Time":"2026-12-25T21:00:32.713976769-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\ttesting/testing.go:2260 +0x4d4\n"}
+{"Time":"2026-12-25T21:00:32.713981013-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\n"}
+{"Time":"2026-12-25T21:00:32.713985547-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"goroutine 4 [sleep]:\n"}
+{"Time":"2026-12-25T21:00:32.713989939-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"time.Sleep(0x3b9aca00)\n"}
+{"Time":"2026-12-25T21:00:32.713994516-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\truntime/time.go:368 +0x165\n"}
+{"Time":"2026-12-25T21:00:32.713998949-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"demo/parallel.TestParallel.func1(0x68c7ea26488)\n"}
+{"Time":"2026-12-25T21:00:32.714007633-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\tdemo/parallel/parallel_test.go:14 +0x94\n"}
+{"Time":"2026-12-25T21:00:32.714016119-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"testing.tRunner(0x68c7ea26488, 0x6d4548)\n"}
+{"Time":"2026-12-25T21:00:32.714020772-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\ttesting/testing.go:2195 +0xea\n"}
+{"Time":"2026-12-25T21:00:32.714025685-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"created by testing.(*T).Run in goroutine 3\n"}
+{"Time":"2026-12-25T21:00:32.714030266-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\ttesting/testing.go:2260 +0x4d4\n"}
+{"Time":"2026-12-25T21:00:32.714034567-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\n"}
+{"Time":"2026-12-25T21:00:32.714039004-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"goroutine 5 [sleep]:\n"}
+{"Time":"2026-12-25T21:00:32.714043526-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"time.Sleep(0x3b9aca00)\n"}
+{"Time":"2026-12-25T21:00:32.714050339-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\truntime/time.go:368 +0x165\n"}
+{"Time":"2026-12-25T21:00:32.714056522-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"demo/parallel.TestParallel.func1(0x68c7ea266c8)\n"}
+{"Time":"2026-12-25T21:00:32.714157187-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\tdemo/parallel/parallel_test.go:14 +0x94\n"}
+{"Time":"2026-12-25T21:00:32.714163734-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"testing.tRunner(0x68c7ea266c8, 0x6d4548)\n"}
+{"Time":"2026-12-25T21:00:32.714168264-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\ttesting/testing.go:2195 +0xea\n"}
+{"Time":"2026-12-25T21:00:32.714172638-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"created by testing.(*T).Run in goroutine 3\n"}
+{"Time":"2026-12-25T21:00:32.71417702-05:00","Action":"output","Package":"demo/parallel","Test":"TestParallel/B","Output":"\ttesting/testing.go:2260 +0x4d4\n"}
+{"Time":"2026-12-25T21:00:32.715880634-05:00","Action":"output","Package":"demo/parallel","Output":"FAIL\tdemo/parallel\t0.309s\n","OutputType":"frame"}
+{"Time":"2026-12-25T21:00:32.715952406-05:00","Action":"fail","Package":"demo/parallel","Elapsed":0.313}

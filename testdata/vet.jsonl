@@ -1,0 +1,6 @@
+{"ImportPath":"demo/vet","Action":"build-output","Output":"# demo/vet\n"}
+{"ImportPath":"demo/vet","Action":"build-output","Output":"vet/vet.go:5:26: fmt.Printf format %s has arg 1 of wrong type int\n"}
+{"ImportPath":"demo/vet","Action":"build-fail"}
+{"Time":"2026-12-25T20:35:24.278060764-05:00","Action":"start","Package":"demo/vet"}
+{"Time":"2026-12-25T20:35:24.278159588-05:00","Action":"output","Package":"demo/vet","Output":"FAIL\tdemo/vet [build failed]\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:24.278180088-05:00","Action":"fail","Package":"demo/vet","Elapsed":0,"FailedBuild":"demo/vet"}

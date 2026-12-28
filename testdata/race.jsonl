@@ -1,0 +1,35 @@
+{"Time":"2026-12-25T20:36:08.745896281-05:00","Action":"start","Package":"demo/race"}
+{"Time":"2026-12-25T20:36:08.772219879-05:00","Action":"run","Package":"demo/race","Test":"TestR"}
+{"Time":"2026-12-25T20:36:08.772361223-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"=== RUN   TestR\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:36:08.773836412-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"==================\n"}
+{"Time":"2026-12-25T20:36:08.773897905-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"WARNING: DATA RACE\n"}
+{"Time":"2026-12-25T20:36:08.773904457-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"Read at 0x00c0000ae168 by goroutine 9:\n"}
+{"Time":"2026-12-25T20:36:08.773911305-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"  demo/race.TestR.func1()\n"}
+{"Time":"2026-12-25T20:36:08.773916588-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"      demo/race/r_test.go:13 +0x33\n"}
+{"Time":"2026-12-25T20:36:08.773921025-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"\n"}
+{"Time":"2026-12-25T20:36:08.773927035-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"Previous write at 0x00c0000ae168 by goroutine 8:\n"}
+{"Time":"2026-12-25T20:36:08.773933355-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"  demo/race.TestR.func1()\n"}
+{"Time":"2026-12-25T20:36:08.773938432-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"      demo/race/r_test.go:13 +0x45\n"}
+{"Time":"2026-12-25T20:36:08.77394403-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"\n"}
+{"Time":"2026-12-25T20:36:08.773948715-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"Goroutine 9 (running) created at:\n"}
+{"Time":"2026-12-25T20:36:08.773953313-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"  demo/race.TestR()\n"}
+{"Time":"2026-12-25T20:36:08.773958321-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"      demo/race/r_test.go:13 +0x78\n"}
+{"Time":"2026-12-25T20:36:08.77396369-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"  testing.tRunner()\n"}
+{"Time":"2026-12-25T20:36:08.773969195-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"      testing/testing.go:2195 +0x21c\n"}
+{"Time":"2026-12-25T20:36:08.773974139-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"  testing.(*T).Run.gowrap1()\n"}
+{"Time":"2026-12-25T20:36:08.773986756-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"      testing/testing.go:2260 +0x38\n"}
+{"Time":"2026-12-25T20:36:08.773991662-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"\n"}
+{"Time":"2026-12-25T20:36:08.773996686-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"Goroutine 8 (finished) created at:\n"}
+{"Time":"2026-12-25T20:36:08.774001968-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"  demo/race.TestR()\n"}
+{"Time":"2026-12-25T20:36:08.774007293-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"      demo/race/r_test.go:13 +0x78\n"}
+{"Time":"2026-12-25T20:36:08.77401241-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"  testing.tRunner()\n"}
+{"Time":"2026-12-25T20:36:08.774022166-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"      testing/testing.go:2195 +0x21c\n"}
+{"Time":"2026-12-25T20:36:08.774027481-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"  testing.(*T).Run.gowrap1()\n"}
+{"Time":"2026-12-25T20:36:08.774032738-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"      testing/testing.go:2260 +0x38\n"}
+{"Time":"2026-12-25T20:36:08.774037696-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"==================\n"}
+{"Time":"2026-12-25T20:36:08.776073882-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"    testing.go:1867: race detected during execution of test\n","OutputType":"error"}
+{"Time":"2026-12-25T20:36:08.776157538-05:00","Action":"output","Package":"demo/race","Test":"TestR","Output":"--- FAIL: TestR (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:36:08.776167883-05:00","Action":"fail","Package":"demo/race","Test":"TestR","Elapsed":0}
+{"Time":"2026-12-25T20:36:08.776186902-05:00","Action":"output","Package":"demo/race","Output":"FAIL\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:36:08.778637169-05:00","Action":"output","Package":"demo/race","Output":"FAIL\tdemo/race\t0.030s\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:36:08.778696528-05:00","Action":"fail","Package":"demo/race","Elapsed":0.033}

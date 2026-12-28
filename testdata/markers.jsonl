@@ -1,0 +1,36 @@
+{"Time":"2026-12-25T20:53:41.577718301-05:00","Action":"start","Package":"demo/markers"}
+{"Time":"2026-12-25T20:53:41.585283697-05:00","Action":"run","Package":"demo/markers","Test":"TestPrint"}
+{"Time":"2026-12-25T20:53:41.585479474-05:00","Action":"output","Package":"demo/markers","Test":"TestPrint","Output":"=== RUN   TestPrint\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:53:41.585737153-05:00","Action":"output","Package":"demo/markers","Test":"TestPrint","Output":"panic: simulated\n"}
+{"Time":"2026-12-25T20:53:41.585831786-05:00","Action":"output","Package":"demo/markers","Test":"TestPrint","Output":"--- PASS: TestPrint (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:53:41.585892833-05:00","Action":"pass","Package":"demo/markers","Test":"TestPrint","Elapsed":0}
+{"Time":"2026-12-25T20:53:41.585985984-05:00","Action":"run","Package":"demo/markers","Test":"TestTimeout"}
+{"Time":"2026-12-25T20:53:41.585994147-05:00","Action":"output","Package":"demo/markers","Test":"TestTimeout","Output":"=== RUN   TestTimeout\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:53:41.586044224-05:00","Action":"output","Package":"demo/markers","Test":"TestTimeout","Output":"panic: test timed out after 1s\n"}
+{"Time":"2026-12-25T20:53:41.58610102-05:00","Action":"output","Package":"demo/markers","Test":"TestTimeout","Output":"--- PASS: TestTimeout (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:53:41.586144155-05:00","Action":"pass","Package":"demo/markers","Test":"TestTimeout","Elapsed":0}
+{"Time":"2026-12-25T20:53:41.586184643-05:00","Action":"run","Package":"demo/markers","Test":"TestRace"}
+{"Time":"2026-12-25T20:53:41.586191425-05:00","Action":"output","Package":"demo/markers","Test":"TestRace","Output":"=== RUN   TestRace\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:53:41.58623859-05:00","Action":"output","Package":"demo/markers","Test":"TestRace","Output":"WARNING: DATA RACE\n"}
+{"Time":"2026-12-25T20:53:41.58628223-05:00","Action":"output","Package":"demo/markers","Test":"TestRace","Output":"--- PASS: TestRace (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:53:41.586324271-05:00","Action":"pass","Package":"demo/markers","Test":"TestRace","Elapsed":0}
+{"Time":"2026-12-25T20:53:41.586363002-05:00","Action":"run","Package":"demo/markers","Test":"TestCache"}
+{"Time":"2026-12-25T20:53:41.586371263-05:00","Action":"output","Package":"demo/markers","Test":"TestCache","Output":"=== RUN   TestCache\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:53:41.586417399-05:00","Action":"output","Package":"demo/markers","Test":"TestCache","Output":"ok  \tdemo/markers\t(cached)\n"}
+{"Time":"2026-12-25T20:53:41.5864613-05:00","Action":"output","Package":"demo/markers","Test":"TestCache","Output":"--- PASS: TestCache (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:53:41.586502773-05:00","Action":"pass","Package":"demo/markers","Test":"TestCache","Elapsed":0}
+{"Time":"2026-12-25T20:53:41.586541811-05:00","Action":"run","Package":"demo/markers","Test":"TestFail"}
+{"Time":"2026-12-25T20:53:41.586549066-05:00","Action":"output","Package":"demo/markers","Test":"TestFail","Output":"=== RUN   TestFail\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:53:41.586659558-05:00","Action":"output","Package":"demo/markers","Test":"TestFail","Output":"    markers_test.go:22: before\n"}
+{"Time":"2026-12-25T20:53:41.586738826-05:00","Action":"output","Package":"demo/markers","Test":"TestFail","Output":"    markers_test.go:23: marked failure\n","OutputType":"error"}
+{"Time":"2026-12-25T20:53:41.58678277-05:00","Action":"output","Package":"demo/markers","Test":"TestFail","Output":"    markers_test.go:25: noise\n"}
+{"Time":"2026-12-25T20:53:41.586819771-05:00","Action":"output","Package":"demo/markers","Test":"TestFail","Output":"    markers_test.go:25: noise\n"}
+{"Time":"2026-12-25T20:53:41.586856968-05:00","Action":"output","Package":"demo/markers","Test":"TestFail","Output":"    markers_test.go:25: noise\n"}
+{"Time":"2026-12-25T20:53:41.586903304-05:00","Action":"output","Package":"demo/markers","Test":"TestFail","Output":"    markers_test.go:25: noise\n"}
+{"Time":"2026-12-25T20:53:41.58696723-05:00","Action":"output","Package":"demo/markers","Test":"TestFail","Output":"    markers_test.go:25: noise\n"}
+{"Time":"2026-12-25T20:53:41.587032409-05:00","Action":"output","Package":"demo/markers","Test":"TestFail","Output":"    markers_test.go:25: noise\n"}
+{"Time":"2026-12-25T20:53:41.587073454-05:00","Action":"output","Package":"demo/markers","Test":"TestFail","Output":"--- FAIL: TestFail (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:53:41.587119541-05:00","Action":"fail","Package":"demo/markers","Test":"TestFail","Elapsed":0}
+{"Time":"2026-12-25T20:53:41.587163488-05:00","Action":"output","Package":"demo/markers","Output":"FAIL\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:53:41.589475455-05:00","Action":"output","Package":"demo/markers","Output":"FAIL\tdemo/markers\t0.011s\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:53:41.589554895-05:00","Action":"fail","Package":"demo/markers","Elapsed":0.012}

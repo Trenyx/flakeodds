@@ -1,0 +1,6 @@
+{"Time":"2026-12-25T20:35:22.792077015-05:00","Action":"start","Package":"demo/exit"}
+{"Time":"2026-12-25T20:35:22.798078639-05:00","Action":"run","Package":"demo/exit","Test":"TestExit"}
+{"Time":"2026-12-25T20:35:22.798185536-05:00","Action":"output","Package":"demo/exit","Test":"TestExit","Output":"=== RUN   TestExit\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:22.798220135-05:00","Action":"output","Package":"demo/exit","Test":"TestExit","Output":"2026/12/25 20:35:22 connection closed\n"}
+{"Time":"2026-12-25T20:35:22.798919989-05:00","Action":"output","Package":"demo/exit","Output":"FAIL\tdemo/exit\t0.005s\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:35:22.801023267-05:00","Action":"fail","Package":"demo/exit","Elapsed":0.009}

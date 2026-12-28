@@ -1,0 +1,5 @@
+{"Time":"2026-12-26T01:29:05.913581123-05:00","Action":"start","Package":"demo/exit"}
+{"Time":"2026-12-26T01:29:05.925829036-05:00","Action":"run","Package":"demo/exit","Test":"TestExit"}
+{"Time":"2026-12-26T01:29:05.925929901-05:00","Action":"output","Package":"demo/exit","Test":"TestExit","Output":"=== RUN   TestExit\n","OutputType":"frame"}
+{"Time":"2026-12-26T01:29:05.936651659-05:00","Action":"output","Package":"demo/exit","Test":"TestExit","Output":"ok  \tdemo/exit\t0.019s\n"}
+{"Time":"2026-12-26T01:29:05.936748359-05:00","Action":"pass","Package":"demo/exit","Test":"TestExit","Elapsed":0.023}

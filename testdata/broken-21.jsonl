@@ -1,0 +1,9 @@
+FAIL	ex.com/demo/broken [build failed]
+{"Time":"2026-12-25T22:49:50.320430288-05:00","Action":"start","Package":"ex.com/demo/good"}
+{"Time":"2026-12-25T22:49:50.325338107-05:00","Action":"run","Package":"ex.com/demo/good","Test":"TestGood"}
+{"Time":"2026-12-25T22:49:50.325388651-05:00","Action":"output","Package":"ex.com/demo/good","Test":"TestGood","Output":"=== RUN   TestGood\n"}
+{"Time":"2026-12-25T22:49:50.325407882-05:00","Action":"output","Package":"ex.com/demo/good","Test":"TestGood","Output":"--- PASS: TestGood (0.00s)\n"}
+{"Time":"2026-12-25T22:49:50.325414027-05:00","Action":"pass","Package":"ex.com/demo/good","Test":"TestGood","Elapsed":0}
+{"Time":"2026-12-25T22:49:50.325423391-05:00","Action":"output","Package":"ex.com/demo/good","Output":"PASS\n"}
+{"Time":"2026-12-25T22:49:50.32576505-05:00","Action":"output","Package":"ex.com/demo/good","Output":"ok  \tex.com/demo/good\t0.003s\n"}
+{"Time":"2026-12-25T22:49:50.325807832-05:00","Action":"pass","Package":"ex.com/demo/good","Elapsed":0.005}

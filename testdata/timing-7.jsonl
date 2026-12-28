@@ -1,0 +1,9 @@
+{"Time":"2026-12-25T20:36:15.364794634-05:00","Action":"start","Package":"demo/timing"}
+{"Time":"2026-12-25T20:36:15.37102624-05:00","Action":"run","Package":"demo/timing","Test":"TestReady"}
+{"Time":"2026-12-25T20:36:15.371139101-05:00","Action":"output","Package":"demo/timing","Test":"TestReady","Output":"=== RUN   TestReady\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:36:15.371178789-05:00","Action":"output","Package":"demo/timing","Test":"TestReady","Output":"    timing_test.go:15: consumer ran before producer\n","OutputType":"error"}
+{"Time":"2026-12-25T20:36:15.371190707-05:00","Action":"output","Package":"demo/timing","Test":"TestReady","Output":"--- FAIL: TestReady (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:36:15.371196778-05:00","Action":"fail","Package":"demo/timing","Test":"TestReady","Elapsed":0}
+{"Time":"2026-12-25T20:36:15.371206507-05:00","Action":"output","Package":"demo/timing","Output":"FAIL\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:36:15.374165612-05:00","Action":"output","Package":"demo/timing","Output":"FAIL\tdemo/timing\t0.009s\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:36:15.37423211-05:00","Action":"fail","Package":"demo/timing","Elapsed":0.009}

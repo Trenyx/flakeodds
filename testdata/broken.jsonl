@@ -1,0 +1,15 @@
+{"ImportPath":"demo/a [demo/a.test]","Action":"build-output","Output":"# demo/a [demo/a.test]\n"}
+{"ImportPath":"demo/a [demo/a.test]","Action":"build-output","Output":"a/broken.go:5:9: undefined: missing\n"}
+{"ImportPath":"demo/a [demo/a.test]","Action":"build-fail"}
+{"Time":"2026-12-25T20:40:14.179648265-05:00","Action":"start","Package":"demo/a"}
+{"Time":"2026-12-25T20:40:14.179898405-05:00","Action":"output","Package":"demo/a","Output":"FAIL\tdemo/a [build failed]\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:40:14.179931018-05:00","Action":"fail","Package":"demo/a","Elapsed":0,"FailedBuild":"demo/a [demo/a.test]"}
+{"Time":"2026-12-25T20:40:14.509600387-05:00","Action":"start","Package":"demo/b"}
+{"Time":"2026-12-25T20:40:14.516685869-05:00","Action":"run","Package":"demo/b","Test":"TestSame"}
+{"Time":"2026-12-25T20:40:14.516787706-05:00","Action":"output","Package":"demo/b","Test":"TestSame","Output":"=== RUN   TestSame\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:40:14.516810308-05:00","Action":"output","Package":"demo/b","Test":"TestSame","Output":"    b_test.go:5: always\n","OutputType":"error"}
+{"Time":"2026-12-25T20:40:14.51682273-05:00","Action":"output","Package":"demo/b","Test":"TestSame","Output":"--- FAIL: TestSame (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:40:14.516830559-05:00","Action":"fail","Package":"demo/b","Test":"TestSame","Elapsed":0}
+{"Time":"2026-12-25T20:40:14.516837085-05:00","Action":"output","Package":"demo/b","Output":"FAIL\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:40:14.522493458-05:00","Action":"output","Package":"demo/b","Output":"FAIL\tdemo/b\t0.012s\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:40:14.522573798-05:00","Action":"fail","Package":"demo/b","Elapsed":0.013}

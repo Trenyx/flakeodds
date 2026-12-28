@@ -1,0 +1,15 @@
+{"Time":"2026-12-25T20:40:17.012527723-05:00","Action":"start","Package":"demo/cpu"}
+{"Time":"2026-12-25T20:40:17.017369469-05:00","Action":"output","Package":"demo/cpu","Output":"goos: linux\n"}
+{"Time":"2026-12-25T20:40:17.01752877-05:00","Action":"output","Package":"demo/cpu","Output":"goarch: amd64\n"}
+{"Time":"2026-12-25T20:40:17.017535554-05:00","Action":"output","Package":"demo/cpu","Output":"pkg: demo/cpu\n"}
+{"Time":"2026-12-25T20:40:17.017591911-05:00","Action":"output","Package":"demo/cpu","Output":"cpu: redacted\n"}
+{"Time":"2026-12-25T20:40:17.017604676-05:00","Action":"run","Package":"demo/cpu","Test":"BenchmarkB"}
+{"Time":"2026-12-25T20:40:17.017627306-05:00","Action":"output","Package":"demo/cpu","Test":"BenchmarkB","Output":"=== RUN   BenchmarkB\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:40:17.017642463-05:00","Action":"output","Package":"demo/cpu","Test":"BenchmarkB","Output":"BenchmarkB\n"}
+{"Time":"2026-12-25T20:40:17.017650785-05:00","Action":"output","Package":"demo/cpu","Test":"BenchmarkB","Output":"    c_test.go:13: bench broke\n","OutputType":"error"}
+{"Time":"2026-12-25T20:40:17.017673058-05:00","Action":"output","Package":"demo/cpu","Test":"BenchmarkB","Output":"--- FAIL: BenchmarkB\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:40:17.01768077-05:00","Action":"fail","Package":"demo/cpu","Test":"BenchmarkB"}
+{"Time":"2026-12-25T20:40:17.017685047-05:00","Action":"output","Package":"demo/cpu","Output":"FAIL\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:40:17.018298918-05:00","Action":"output","Package":"demo/cpu","Output":"exit status 1\n"}
+{"Time":"2026-12-25T20:40:17.01834063-05:00","Action":"output","Package":"demo/cpu","Output":"FAIL\tdemo/cpu\t0.005s\n","OutputType":"frame"}
+{"Time":"2026-12-25T20:40:17.018359994-05:00","Action":"fail","Package":"demo/cpu","Elapsed":0.006}
